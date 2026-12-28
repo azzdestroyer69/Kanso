@@ -1,0 +1,56 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+
+/* Begin PBXFileReference section */
+		AD0000000000000000000001 /* Kanso.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Kanso.swift; sourceTree = "<group>"; };
+		AD0000000000000000000002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AD0000000000000000000003 /* Web */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Web; sourceTree = "<group>"; };
+		AD0000000000000000000007 /* Kanso.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Kanso.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXBuildFile section */
+		AD0000000000000000000004 /* Kanso.swift */ = {isa = PBXBuildFile; fileRef = AD0000000000000000000001 /* Kanso.swift */; };
+		AD0000000000000000000005 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = AD0000000000000000000002 /* Assets.xcassets */; };
+		AD0000000000000000000006 /* Web */ = {isa = PBXBuildFile; fileRef = AD0000000000000000000003 /* Web */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXGroup section */
+		AD0000000000000000000008 /* Main */ = {isa = PBXGroup; children = (AD0000000000000000000009, AD000000000000000000000A,); sourceTree = "<group>"; };
+		AD0000000000000000000009 /* Kanso */ = {isa = PBXGroup; path = Kanso; children = (AD0000000000000000000001, AD0000000000000000000002, AD0000000000000000000003,); sourceTree = "<group>"; };
+		AD000000000000000000000A /* Products */ = {isa = PBXGroup; name = Products; children = (AD0000000000000000000007,); sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AD000000000000000000000B /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (AD0000000000000000000004,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AD000000000000000000000C /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (AD0000000000000000000005, AD0000000000000000000006,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AD000000000000000000000D /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		AD000000000000000000000E /* Kanso */ = {isa = PBXNativeTarget; buildConfigurationList = AD0000000000000000000010; buildPhases = (AD000000000000000000000B, AD000000000000000000000D, AD000000000000000000000C,); buildRules = (); dependencies = (); name = Kanso; productName = Kanso; productReference = AD0000000000000000000007; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD000000000000000000000F /* Project object */ = {isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = YES; TargetAttributes = { AD000000000000000000000E = {ProvisioningStyle = Automatic; }; }; }; buildConfigurationList = AD0000000000000000000011; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = AD0000000000000000000008; productRefGroup = AD000000000000000000000A; projectDirPath = ""; projectRoot = ""; targets = (AD000000000000000000000E /* Kanso */,); };
+/* End PBXProject section */
+
+/* Begin XCConfigurationList section */
+		AD0000000000000000000010 /* Build configurations */ = {isa = XCConfigurationList; buildConfigurations = (AD0000000000000000000020, AD0000000000000000000021,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		AD0000000000000000000011 /* Build configurations */ = {isa = XCConfigurationList; buildConfigurations = (AD0000000000000000000022, AD0000000000000000000023,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+/* Begin XCBuildConfiguration section */
+		AD0000000000000000000020 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 3; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_NSCameraUsageDescription = "Take a picture for a manuscript cover or research notes."; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Choose a picture for a manuscript cover or research notes."; MARKETING_VERSION = 0.4.1; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; PRODUCT_BUNDLE_IDENTIFIER = com.kanso.workspace.a6ae84844; PRODUCT_NAME = Kanso; SUPPORTS_MACCATALYST = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",); }; name = Debug; };
+		AD0000000000000000000021 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 3; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_NSCameraUsageDescription = "Take a picture for a manuscript cover or research notes."; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Choose a picture for a manuscript cover or research notes."; MARKETING_VERSION = 0.4.1; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; PRODUCT_BUNDLE_IDENTIFIER = com.kanso.workspace.a6ae84844; PRODUCT_NAME = Kanso; SUPPORTS_MACCATALYST = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",); }; name = Release; };
+		AD0000000000000000000022 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ENABLE_TESTABILITY = YES; }; name = Debug; };
+		AD0000000000000000000023 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+/* End XCBuildConfiguration section */
+}; rootObject = AD000000000000000000000F /* Project object */;
+}

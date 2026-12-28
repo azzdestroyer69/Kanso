@@ -1,0 +1,16 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive/
+*.ipa
+*.app/
+*.p12
+*.mobileprovision
+*.provisionprofile
+.env*
+Kanso-*.json
+*.zip
+.venv/
+__pycache__/
